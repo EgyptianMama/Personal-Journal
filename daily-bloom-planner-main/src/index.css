@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Caveat:wght@400;500;600&display=swap');
+
+/* Dark mode theme – cozy evening journal */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 96%;
+    --foreground: 30 10% 20%;
+
+    --card: 39 40% 94%;
+    --card-foreground: 30 10% 20%;
+
+    --popover: 39 40% 94%;
+    --popover-foreground: 30 10% 20%;
+
+    --primary: 28 40% 45%;
+    --primary-foreground: 36 33% 96%;
+
+    --secondary: 35 30% 88%;
+    --secondary-foreground: 30 10% 25%;
+
+    --muted: 36 20% 90%;
+    --muted-foreground: 30 8% 50%;
+
+    --accent: 150 20% 75%;
+    --accent-foreground: 150 25% 25%;
+
+    --destructive: 0 60% 55%;
+    --destructive-foreground: 36 33% 96%;
+
+    --border: 33 20% 85%;
+    --input: 33 20% 85%;
+    --ring: 28 40% 45%;
+
+    --radius: 0.75rem;
+
+    --journal-cream: 40 45% 95%;
+    --journal-warm: 30 35% 88%;
+    --journal-rose: 350 30% 85%;
+    --journal-sage: 150 20% 82%;
+    --journal-lavender: 260 20% 88%;
+    --journal-sky: 210 30% 87%;
+    --journal-peach: 20 50% 88%;
+    --journal-ink: 30 15% 25%;
+    --journal-light-ink: 30 10% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 30 10% 10%;
+    --foreground: 36 20% 88%;
+
+    --card: 30 10% 13%;
+    --card-foreground: 36 20% 88%;
+
+    --popover: 30 10% 13%;
+    --popover-foreground: 36 20% 88%;
+
+    --primary: 28 45% 55%;
+    --primary-foreground: 30 10% 8%;
+
+    --secondary: 30 10% 16%;
+    --secondary-foreground: 36 20% 85%;
+
+    --muted: 30 8% 18%;
+    --muted-foreground: 30 12% 55%;
+
+    --accent: 150 15% 22%;
+    --accent-foreground: 150 20% 80%;
+
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 36 20% 90%;
+
+    --border: 30 8% 20%;
+    --input: 30 8% 20%;
+    --ring: 28 45% 55%;
+
+    --journal-cream: 30 10% 14%;
+    --journal-warm: 30 12% 18%;
+    --journal-rose: 350 15% 18%;
+    --journal-sage: 150 12% 16%;
+    --journal-lavender: 260 12% 18%;
+    --journal-sky: 210 15% 18%;
+    --journal-peach: 20 25% 20%;
+    --journal-ink: 36 20% 85%;
+    --journal-light-ink: 30 12% 55%;
+
+    --sidebar-background: 30 10% 10%;
+    --sidebar-foreground: 36 20% 85%;
+    --sidebar-primary: 28 45% 55%;
+    --sidebar-primary-foreground: 30 10% 8%;
+    --sidebar-accent: 30 8% 16%;
+    --sidebar-accent-foreground: 36 20% 85%;
+    --sidebar-border: 30 8% 20%;
+    --sidebar-ring: 28 45% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+  .font-handwritten {
+    font-family: 'Caveat', cursive;
+  }
+  .journal-shadow {
+    box-shadow: 0 1px 3px hsl(30 15% 25% / 0.06), 0 4px 12px hsl(30 15% 25% / 0.04);
+  }
+  .journal-divider {
+    @apply border-b border-dashed;
+    border-color: hsl(var(--border));
+  }
+}
